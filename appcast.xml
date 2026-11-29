@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Relecture Updates</title>
+    <link>https://relecture.xyz/</link>
+    <description>Updates for Relecture for macOS (Apple Silicon).</description>
+    <language>en</language>
+    <item>
+      <title>Relecture 0.1.4</title>
+      <pubDate>Sun, 29 Nov 2026 14:25:09 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/manateeit/relecture-releases/releases/download/v0.1.4/Relecture-0.1.4.dmg" length="11400306" type="application/octet-stream" sparkle:sha256="dadce0d32b52cedf067ef37c9fcf26368d82620fb4815912fa8a707d01db9c16" />
+    </item>
+  </channel>
+</rss>
