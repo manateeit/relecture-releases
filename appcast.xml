@@ -6,12 +6,12 @@
     <description>Updates for Relecture for macOS (Apple Silicon).</description>
     <language>en</language>
     <item>
-      <title>Relecture 0.1.8</title>
-      <pubDate>Sun, 29 Nov 2026 15:01:20 +0000</pubDate>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
+      <title>Relecture 0.1.9</title>
+      <pubDate>Sun, 29 Nov 2026 15:16:24 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/manateeit/relecture-releases/releases/download/v0.1.8/Relecture-0.1.8.dmg" length="11490312" type="application/octet-stream" sparkle:sha256="cfea733174487e3317ba030e072dbf0c37a94ddc2997e8e55ff6e06357c46629" />
+      <enclosure url="https://github.com/manateeit/relecture-releases/releases/download/v0.1.9/Relecture-0.1.9.dmg" length="11500924" type="application/octet-stream" sparkle:sha256="39338c1b79185302b86381e295c4e9be7afd5d8f2e35bc987a4a0dcee47835f8" />
     </item>
   </channel>
 </rss>
